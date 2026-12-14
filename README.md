@@ -55,6 +55,16 @@ scripts/                   통계 생성과 데이터 검증 도구
 | `assets/` | `scripts/` 생성·검증 도구 |
 | `data/` | Strava 원본 내보내기, 저장소 이력 |
 
+### 조회수
+
+사이트 하단에 오늘·이번 주·이번 달·누적 조회수를 표시합니다([`assets/js/views.js`](assets/js/views.js)).
+
+- GitHub Pages에는 서버 집계가 없어 무료 카운터 API [Abacus](https://abacus.jasoncameron.dev)를 씁니다(네임스페이스 `kthss01-endurance-yearbook`).
+- 같은 탭에서 새로고침한 것은 한 번만 셉니다. 순방문자 수가 아니라 대략적인 조회수입니다.
+- 기간은 한국 시간 기준이고, 주간은 월요일에 시작하는 ISO 주차입니다.
+- 로컬 미리보기에서는 세지 않고 값만 읽습니다.
+- 카운터는 6개월 동안 접근이 없으면 서비스에서 만료됩니다.
+
 ### 로컬 미리보기
 
 브라우저가 JSON 데이터를 HTTP로 불러오므로 `index.html`을 직접 열면 동작하지 않습니다. 저장소 루트에서 로컬 서버를 띄웁니다.
