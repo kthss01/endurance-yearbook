@@ -744,6 +744,18 @@ const MEDIA = {
     "assets/images/events/2026-incheon-full-marathon/heart-rate-chart.jpg",
     "assets/images/events/2026-incheon-full-marathon/venue-night.jpg",
   ],
+  "2026-hanam-trail-run-10k": [
+    "assets/images/events/2026-hanam-trail-run-10k/cover.jpg",
+    "assets/images/events/2026-hanam-trail-run-10k/official-certificate.jpg",
+    "assets/images/events/2026-hanam-trail-run-10k/official-result.jpg",
+    "assets/images/events/2026-hanam-trail-run-10k/official-ranking.jpg",
+    "assets/images/events/2026-hanam-trail-run-10k/route-summary.jpg",
+    "assets/images/events/2026-hanam-trail-run-10k/strava-chart-1.jpg",
+    "assets/images/events/2026-hanam-trail-run-10k/strava-chart-2.jpg",
+    "assets/images/events/2026-hanam-trail-run-10k/strava-chart-3.jpg",
+    "assets/images/events/2026-hanam-trail-run-10k/strava-chart-4.jpg",
+    "assets/images/events/2026-hanam-trail-run-10k/strava-chart-5.jpg",
+  ],
 };
 const JOURNEY_MEDIA = {
   "2026-ic200-vector": [
@@ -956,6 +968,7 @@ const STRAVA_LINKS = {
   "2026-seoul-200k-brevet": "18898997887",
   "2026-bingrae-granfondo": "20510706046",
   "2026-asics-gofree-10k": "21064492699",
+  "2026-hanam-trail-run-10k": "21326323869",
 };
 const JOURNEY_STRAVA = {
   "2025-randonneurs-virtual-200k": "13630226993",
@@ -1748,6 +1761,21 @@ const AI_ANALYSIS = {
       "동호회 활동은 회복 주간에 배치해 주요 대회와 겹치지 않게 합니다.",
     ],
   },
+  "2026-hanam-trail-run-10k": {
+    facts: [
+      "공식 기록은 00:49:41(배번호 12163, 10K 로드)로 종합 122/711위·남자 107/457위·M35-39 16/58위입니다.",
+      "공식 구간 기록은 5.0 km 00:24:50(4:58/km) · 7.6 km 00:37:51(5:06/km) · 10.0 km 00:49:41(4:49/km)입니다.",
+      "Strava 기록은 10.05 km · 이동 00:49:44 · 상승 7 m, 평균 심박 163 bpm · 최고 181 bpm입니다.",
+      "2025년 제3연륙교 10 km(00:49:47.31)보다 6초 빨라 10 km 최고 기록을 경신했습니다.",
+    ],
+    assessment:
+      "평지 코스에서 초반 5 km를 목표 페이스(5:00/km)보다 빠르게 통과했고, 중반에는 5:06/km까지 느려졌다가 마지막 2.4 km를 4:49/km로 끌어올려 50분 안에 들어왔습니다. 대회 주간 러닝 훈련이 없었고 공복에 에너지 젤 하나만 먹고 출발했으며, 초반부터 심박이 높았던 점이 중반 페이스 하락과 맞물린 것으로 보입니다.",
+    next: [
+      "10 km 대회는 첫 1~2 km를 목표 페이스에 맞추고 심박이 안정된 뒤 속도를 올립니다.",
+      "대회 2~3시간 전에 가벼운 식사를 해 공복 출발을 피합니다.",
+      "대회 주간에도 짧은 페이스 주를 1회 넣어 5:00/km 감각을 유지합니다.",
+    ],
+  },
 };
 // 연간 기록 카드(가장 멀리 간 날·가장 많이 오른 날) 사진. 같은 날 대회·여정 사진은 경로를 재사용한다.
 const RECORD_MEDIA = {
@@ -1774,6 +1802,7 @@ const RECORD_MEDIA = {
 // 대표 사진 초점 위치(object-position). 썸네일·상세 상단에서 피사체가 잘리지 않도록 사진별로 지정한다.
 const COVER_FOCUS = {
   "assets/images/events/2026-siheung-half/cover.jpg": "50% 88%",
+  "assets/images/events/2026-hanam-trail-run-10k/cover.jpg": "50% 78%",
 };
 // 인터넷 자유 라이선스 사진의 출처(캡션·작가·라이선스·원본 페이지). 대회 당일 사진이 아니면 캡션에 밝힌다.
 const IMAGE_CREDITS = {

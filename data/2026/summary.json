@@ -1,38 +1,38 @@
 {
-  "activityCount": 878,
-  "distanceKm": 11688.8,
-  "movingHours": 664.1,
-  "elevationGainM": 79898,
+  "activityCount": 941,
+  "distanceKm": 12080.1,
+  "movingHours": 691.3,
+  "elevationGainM": 83390,
   "year": 2026,
   "timezone": "Asia/Seoul",
   "period": {
     "start": "2026-01-01",
-    "end": "2026-11-25"
+    "end": "2026-12-14"
   },
-  "activeDays": 280,
+  "activeDays": 297,
   "sports": {
     "cycling": {
-      "activityCount": 506,
-      "distanceKm": 10572.3,
-      "movingHours": 449.6,
-      "elevationGainM": 71932
+      "activityCount": 546,
+      "distanceKm": 10892.6,
+      "movingHours": 464.5,
+      "elevationGainM": 75417
     },
     "mobility": {
-      "activityCount": 124,
+      "activityCount": 128,
       "distanceKm": 1.7,
-      "movingHours": 36.6,
+      "movingHours": 38.4,
       "elevationGainM": 29
     },
     "running": {
-      "activityCount": 119,
-      "distanceKm": 955.4,
-      "movingHours": 109.7,
-      "elevationGainM": 7005
+      "activityCount": 126,
+      "distanceKm": 1016.7,
+      "movingHours": 116.7,
+      "elevationGainM": 7012
     },
     "swimming": {
-      "activityCount": 119,
-      "distanceKm": 133.4,
-      "movingHours": 61.2,
+      "activityCount": 131,
+      "distanceKm": 143.1,
+      "movingHours": 64.8,
       "elevationGainM": 143
     },
     "walking": {
@@ -444,29 +444,29 @@
       }
     },
     {
-      "activityCount": 49,
-      "distanceKm": 370.6,
-      "movingHours": 22.6,
-      "elevationGainM": 2491,
+      "activityCount": 68,
+      "distanceKm": 496.0,
+      "movingHours": 32.0,
+      "elevationGainM": 3523,
       "month": 11,
-      "activeDays": 18,
+      "activeDays": 23,
       "sports": {
         "cycling": {
-          "activityCount": 36,
-          "distanceKm": 307.3,
-          "movingHours": 13.5,
-          "elevationGainM": 2264
+          "activityCount": 48,
+          "distanceKm": 399.9,
+          "movingHours": 17.9,
+          "elevationGainM": 3296
         },
         "running": {
-          "activityCount": 4,
-          "distanceKm": 60.3,
-          "movingHours": 6.7,
+          "activityCount": 7,
+          "distanceKm": 90.3,
+          "movingHours": 10.2,
           "elevationGainM": 227
         },
         "swimming": {
-          "activityCount": 4,
-          "distanceKm": 2.9,
-          "movingHours": 1.2,
+          "activityCount": 6,
+          "distanceKm": 5.7,
+          "movingHours": 2.3,
           "elevationGainM": 0
         },
         "walking": {
@@ -476,37 +476,37 @@
           "elevationGainM": 0
         },
         "mobility": {
-          "activityCount": 5,
+          "activityCount": 7,
           "distanceKm": 0.0,
-          "movingHours": 1.2,
+          "movingHours": 1.7,
           "elevationGainM": 0
         }
       }
     },
     {
-      "activityCount": 0,
-      "distanceKm": 0.0,
-      "movingHours": 0.0,
-      "elevationGainM": 0,
+      "activityCount": 44,
+      "distanceKm": 265.9,
+      "movingHours": 17.8,
+      "elevationGainM": 2460,
       "month": 12,
-      "activeDays": 0,
+      "activeDays": 12,
       "sports": {
         "cycling": {
-          "activityCount": 0,
-          "distanceKm": 0.0,
-          "movingHours": 0.0,
-          "elevationGainM": 0
+          "activityCount": 28,
+          "distanceKm": 227.7,
+          "movingHours": 10.6,
+          "elevationGainM": 2453
         },
         "running": {
-          "activityCount": 0,
-          "distanceKm": 0.0,
-          "movingHours": 0.0,
-          "elevationGainM": 0
+          "activityCount": 4,
+          "distanceKm": 31.3,
+          "movingHours": 3.5,
+          "elevationGainM": 7
         },
         "swimming": {
-          "activityCount": 0,
-          "distanceKm": 0.0,
-          "movingHours": 0.0,
+          "activityCount": 10,
+          "distanceKm": 6.9,
+          "movingHours": 2.5,
           "elevationGainM": 0
         },
         "walking": {
@@ -516,9 +516,9 @@
           "elevationGainM": 0
         },
         "mobility": {
-          "activityCount": 0,
+          "activityCount": 2,
           "distanceKm": 0.0,
-          "movingHours": 0.0,
+          "movingHours": 1.3,
           "elevationGainM": 0
         }
       }
@@ -546,6 +546,7 @@
     "source": "Strava activities.csv",
     "dateRule": "Activity Date interpreted as UTC and converted to Asia/Seoul (+09:00)",
     "distanceRule": "Detailed Distance column in metres",
-    "timeRule": "Detailed Moving Time column in seconds"
+    "timeRule": "Detailed Moving Time column in seconds",
+    "update": "2026-11-25 저녁~2026-12-14 활동은 Strava 웹 활동 목록의 거리·이동 시간·상승고도로 더함"
   }
 }

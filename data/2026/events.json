@@ -839,5 +839,30 @@
       "assets/images/events/2026-incheon-full-marathon/official-result.jpg",
       "assets/images/events/2026-incheon-full-marathon/route-summary.jpg"
     ]
+  },
+  {
+    "id": "2026-hanam-trail-run-10k",
+    "year": 2026,
+    "date": "2026-12-13",
+    "title": "하남 국제트레일런 페스티벌 10km",
+    "category": "running",
+    "status": "finished",
+    "reviewStatus": "verified",
+    "official": { "time": "00:49:41", "bib": 12163, "course": "10K 로드", "rankOverall": 122, "rankMen": 107, "ageGroupRank": "16위 (M35-39)" },
+    "strava": { "distanceKm": 10.05, "movingTime": "00:49:44", "elevationGainM": 7 },
+    "review": "하남 국제트레일런 페스티벌의 10km 로드 코스를 00:49:41에 완주해 종합 122위·남자 107위·M35-39 16위를 기록했다. 2025년 제3연륙교 10km(00:49:47.31)보다 6초 빠른 10km 최고 기록이다.",
+    "sources": ["strava"],
+    "media": [
+      "assets/images/events/2026-hanam-trail-run-10k/cover.jpg",
+      "assets/images/events/2026-hanam-trail-run-10k/official-certificate.jpg",
+      "assets/images/events/2026-hanam-trail-run-10k/official-result.jpg",
+      "assets/images/events/2026-hanam-trail-run-10k/official-ranking.jpg",
+      "assets/images/events/2026-hanam-trail-run-10k/route-summary.jpg",
+      "assets/images/events/2026-hanam-trail-run-10k/strava-chart-1.jpg",
+      "assets/images/events/2026-hanam-trail-run-10k/strava-chart-2.jpg",
+      "assets/images/events/2026-hanam-trail-run-10k/strava-chart-3.jpg",
+      "assets/images/events/2026-hanam-trail-run-10k/strava-chart-4.jpg",
+      "assets/images/events/2026-hanam-trail-run-10k/strava-chart-5.jpg"
+    ]
   }
 ]

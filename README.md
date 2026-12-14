@@ -57,7 +57,7 @@ scripts/                   통계 생성과 데이터 검증 도구
 
 ### 조회수
 
-사이트 하단에 오늘·이번 주·이번 달·누적 조회수를 표시합니다([`assets/js/views.js`](assets/js/views.js)).
+사이트 상단 바에 오늘·이번 주·이번 달·누적 조회수를 표시합니다(좁은 화면에서는 오늘·누적만)([`assets/js/views.js`](assets/js/views.js)).
 
 - GitHub Pages에는 서버 집계가 없어 무료 카운터 API [Abacus](https://abacus.jasoncameron.dev)를 씁니다(네임스페이스 `kthss01-endurance-yearbook`).
 - 같은 탭에서 새로고침한 것은 한 번만 셉니다. 순방문자 수가 아니라 대략적인 조회수입니다.
